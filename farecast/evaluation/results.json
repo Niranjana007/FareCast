@@ -1,0 +1,804 @@
+{
+  "generated_at": "2026-12-02T11:47:06",
+  "quick_run": false,
+  "environment": {
+    "python": "3.14.2",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  },
+  "split": {
+    "train": {
+      "rows": 191611,
+      "from": "2022-02-11",
+      "to": "2022-03-14",
+      "days_left": [
+        1,
+        32
+      ]
+    },
+    "validation": {
+      "rows": 45306,
+      "from": "2022-03-15",
+      "to": "2022-03-21",
+      "days_left": [
+        33,
+        39
+      ]
+    },
+    "test": {
+      "rows": 63236,
+      "from": "2022-03-22",
+      "to": "2022-03-31",
+      "days_left": [
+        40,
+        49
+      ]
+    }
+  },
+  "selection_rule": "lowest validation MAE",
+  "selected_model": "Random Forest",
+  "models": [
+    {
+      "model": "Group-median baseline",
+      "fit_seconds": 0.1,
+      "validation": {
+        "MAE": 3024.102558160067,
+        "RMSE": 5331.005793894684,
+        "R2": 0.9445339428438198,
+        "MAPE": 0.31034571635934927,
+        "n": 45306
+      },
+      "test": {
+        "MAE": 2927.1229916503257,
+        "RMSE": 5346.577781066421,
+        "R2": 0.9443574692631658,
+        "MAPE": 0.3195241149942551,
+        "n": 63236
+      },
+      "test_by_class": {
+        "Economy": {
+          "MAE": 1365.616053717595,
+          "RMSE": 1970.2181094446375,
+          "R2": -0.006991831881423716,
+          "MAPE": 0.40034758513895163,
+          "n": 43859
+        },
+        "Business": {
+          "MAE": 6461.526294059968,
+          "RMSE": 9192.53133108073,
+          "R2": 0.4418409318720161,
+          "MAPE": 0.13658369196301975,
+          "n": 19377
+        }
+      }
+    },
+    {
+      "model": "Linear Regression",
+      "fit_seconds": 0.8,
+      "validation": {
+        "MAE": 6859.631267128941,
+        "RMSE": 12079.828187807369,
+        "R2": 0.7152062196530118,
+        "MAPE": 0.2735359765994639,
+        "n": 45306
+      },
+      "test": {
+        "MAE": 6511.875294853221,
+        "RMSE": 11634.462562920286,
+        "R2": 0.7365199429197818,
+        "MAPE": 0.27218212007971165,
+        "n": 63236
+      },
+      "test_by_class": {
+        "Economy": {
+          "MAE": 1162.0571190353623,
+          "RMSE": 1671.4216992721786,
+          "R2": 0.27528140144685176,
+          "MAPE": 0.24184567205504579,
+          "n": 43859
+        },
+        "Business": {
+          "MAE": 18620.956957298156,
+          "RMSE": 20866.73274772024,
+          "R2": -1.876051477186516,
+          "MAPE": 0.34084735587027887,
+          "n": 19377
+        }
+      }
+    },
+    {
+      "model": "Random Forest",
+      "fit_seconds": 1.8,
+      "validation": {
+        "MAE": 1167.0856601000862,
+        "RMSE": 2332.6775563659403,
+        "R2": 0.9893801493909029,
+        "MAPE": 0.10041836022105387,
+        "n": 45306
+      },
+      "test": {
+        "MAE": 1092.8611746908036,
+        "RMSE": 2478.5605795315973,
+        "R2": 0.9880421205146243,
+        "MAPE": 0.10099387005822101,
+        "n": 63236
+      },
+      "test_by_class": {
+        "Economy": {
+          "MAE": 538.5211110303363,
+          "RMSE": 938.3392196063555,
+          "R2": 0.7715889699661427,
+          "MAPE": 0.12520421346771632,
+          "n": 43859
+        },
+        "Business": {
+          "MAE": 2347.5858922468974,
+          "RMSE": 4249.1577660744,
+          "R2": 0.8807403693985029,
+          "MAPE": 0.046194806653305116,
+          "n": 19377
+        }
+      }
+    },
+    {
+      "model": "Hist Gradient Boosting",
+      "fit_seconds": 5.2,
+      "validation": {
+        "MAE": 1488.780936257155,
+        "RMSE": 2822.657764123861,
+        "R2": 0.98445017751429,
+        "MAPE": 0.10887309959840907,
+        "n": 45306
+      },
+      "test": {
+        "MAE": 1475.366183259072,
+        "RMSE": 2984.233081144777,
+        "R2": 0.9826651304988956,
+        "MAPE": 0.10586533972203473,
+        "n": 63236
+      },
+      "test_by_class": {
+        "Economy": {
+          "MAE": 567.9958287968166,
+          "RMSE": 953.29174577354,
+          "R2": 0.7642514664836972,
+          "MAPE": 0.12193404042454911,
+          "n": 43859
+        },
+        "Business": {
+          "MAE": 3529.1596691629825,
+          "RMSE": 5196.753108417843,
+          "R2": 0.8216176354697086,
+          "MAPE": 0.06949453185128186,
+          "n": 19377
+        }
+      }
+    }
+  ],
+  "interval_80": {
+    "raw": {
+      "nominal": 0.8,
+      "empirical": 0.7658454045164147,
+      "median_width": 2517.51787166171,
+      "margin_log": 0.0,
+      "median_relative_width": 0.343127716741419
+    },
+    "calibrated": {
+      "nominal": 0.8,
+      "empirical": 0.8050319438294642,
+      "median_width": 2554.390117226045,
+      "margin_log": 0.0029772109756738274,
+      "median_relative_width": 0.3488812738559121
+    },
+    "method": "HistGradientBoosting quantile loss (10th/90th pct) on log price, fit on train; split-conformal margin from validation; coverage measured on test"
+  },
+  "random_split_contrast": {
+    "MAE": 1352.8548507522578,
+    "RMSE": 2864.1614015427676,
+    "R2": 0.9841105185761856,
+    "MAPE": 0.08853853441248662,
+    "n": 60031
+  },
+  "permutation_importance": [
+    {
+      "feature": "class",
+      "importance": 1.556916054121673,
+      "std": 0.015550962492607706
+    },
+    {
+      "feature": "airline",
+      "importance": 0.094988924563708,
+      "std": 0.0016019431994934196
+    },
+    {
+      "feature": "duration_hours",
+      "importance": 0.09316865933141141,
+      "std": 0.004150450664940168
+    },
+    {
+      "feature": "source_city",
+      "importance": 0.03454321446418405,
+      "std": 0.00033780059439064393
+    },
+    {
+      "feature": "destination_city",
+      "importance": 0.03299522021146935,
+      "std": 0.0008558548179668356
+    },
+    {
+      "feature": "arrival_slot",
+      "importance": 0.013850048850166542,
+      "std": 0.0011989843585910043
+    },
+    {
+      "feature": "departure_slot",
+      "importance": 0.009645959030419139,
+      "std": 0.0005848114317961617
+    },
+    {
+      "feature": "stops",
+      "importance": 0.00837232084983428,
+      "std": 0.0005023323797660317
+    },
+    {
+      "feature": "days_left",
+      "importance": 0.0,
+      "std": 0.0
+    }
+  ],
+  "permutation_importance_random_holdout": [
+    {
+      "feature": "class",
+      "importance": 1.5221512899898388,
+      "std": 0.006342329529322826
+    },
+    {
+      "feature": "airline",
+      "importance": 0.10754511424023139,
+      "std": 0.00452840647961258
+    },
+    {
+      "feature": "duration_hours",
+      "importance": 0.09586759424078106,
+      "std": 0.0037516305315138223
+    },
+    {
+      "feature": "destination_city",
+      "importance": 0.03882769450693613,
+      "std": 0.0009238975988390226
+    },
+    {
+      "feature": "source_city",
+      "importance": 0.03627837809785182,
+      "std": 0.0004064683839731475
+    },
+    {
+      "feature": "days_left",
+      "importance": 0.027574899916061525,
+      "std": 0.00038651361607092437
+    },
+    {
+      "feature": "arrival_slot",
+      "importance": 0.015670486922566028,
+      "std": 0.0007742641831943608
+    },
+    {
+      "feature": "stops",
+      "importance": 0.011492835389918077,
+      "std": 0.0007663885702695367
+    },
+    {
+      "feature": "departure_slot",
+      "importance": 0.011324822845432125,
+      "std": 0.0002760455865687827
+    }
+  ],
+  "error_by_route_class": [
+    {
+      "route": "Delhi \u2192 Chennai",
+      "class": "Business",
+      "n": 673,
+      "MAE": 1621.389854259397,
+      "MAPE": 0.030033480765179053
+    },
+    {
+      "route": "Delhi \u2192 Hyderabad",
+      "class": "Business",
+      "n": 588,
+      "MAE": 1450.9711080128363,
+      "MAPE": 0.032126349425138465
+    },
+    {
+      "route": "Bangalore \u2192 Delhi",
+      "class": "Business",
+      "n": 782,
+      "MAE": 1569.6141787044105,
+      "MAPE": 0.03270267924647583
+    },
+    {
+      "route": "Mumbai \u2192 Hyderabad",
+      "class": "Business",
+      "n": 711,
+      "MAE": 1652.76932535654,
+      "MAPE": 0.0334622582053702
+    },
+    {
+      "route": "Delhi \u2192 Bangalore",
+      "class": "Business",
+      "n": 740,
+      "MAE": 1727.972300919972,
+      "MAPE": 0.03459655269516245
+    },
+    {
+      "route": "Mumbai \u2192 Bangalore",
+      "class": "Business",
+      "n": 846,
+      "MAE": 1898.9437698471845,
+      "MAPE": 0.0350420313719905
+    },
+    {
+      "route": "Bangalore \u2192 Mumbai",
+      "class": "Business",
+      "n": 843,
+      "MAE": 2043.7094182153307,
+      "MAPE": 0.035300328616386684
+    },
+    {
+      "route": "Chennai \u2192 Delhi",
+      "class": "Business",
+      "n": 568,
+      "MAE": 1718.6887262919615,
+      "MAPE": 0.03536980204764022
+    },
+    {
+      "route": "Kolkata \u2192 Chennai",
+      "class": "Business",
+      "n": 442,
+      "MAE": 1952.8166632467048,
+      "MAPE": 0.03627380963789817
+    },
+    {
+      "route": "Mumbai \u2192 Chennai",
+      "class": "Business",
+      "n": 625,
+      "MAE": 1987.4335291697614,
+      "MAPE": 0.03778856307274034
+    },
+    {
+      "route": "Kolkata \u2192 Bangalore",
+      "class": "Business",
+      "n": 613,
+      "MAE": 2163.1491603007653,
+      "MAPE": 0.03897633667890387
+    },
+    {
+      "route": "Hyderabad \u2192 Delhi",
+      "class": "Business",
+      "n": 525,
+      "MAE": 1656.9140635303118,
+      "MAPE": 0.0406179252291817
+    },
+    {
+      "route": "Bangalore \u2192 Kolkata",
+      "class": "Business",
+      "n": 654,
+      "MAE": 2526.378913202818,
+      "MAPE": 0.04200223929651846
+    },
+    {
+      "route": "Chennai \u2192 Kolkata",
+      "class": "Business",
+      "n": 433,
+      "MAE": 2438.8526440740065,
+      "MAPE": 0.042736793005704564
+    },
+    {
+      "route": "Hyderabad \u2192 Mumbai",
+      "class": "Business",
+      "n": 627,
+      "MAE": 2270.8662249161284,
+      "MAPE": 0.044128611285572675
+    },
+    {
+      "route": "Hyderabad \u2192 Chennai",
+      "class": "Business",
+      "n": 481,
+      "MAE": 2300.1318888652777,
+      "MAPE": 0.04439668193189031
+    },
+    {
+      "route": "Kolkata \u2192 Mumbai",
+      "class": "Business",
+      "n": 671,
+      "MAE": 2630.6974515973443,
+      "MAPE": 0.04444566484001964
+    },
+    {
+      "route": "Mumbai \u2192 Kolkata",
+      "class": "Business",
+      "n": 815,
+      "MAE": 2610.6751935045913,
+      "MAPE": 0.04567828474327355
+    },
+    {
+      "route": "Kolkata \u2192 Hyderabad",
+      "class": "Business",
+      "n": 507,
+      "MAE": 2736.2255194309923,
+      "MAPE": 0.04985409115536702
+    },
+    {
+      "route": "Hyderabad \u2192 Kolkata",
+      "class": "Business",
+      "n": 518,
+      "MAE": 2746.3082617323576,
+      "MAPE": 0.05103848891895542
+    },
+    {
+      "route": "Bangalore \u2192 Chennai",
+      "class": "Business",
+      "n": 527,
+      "MAE": 2595.6979849857307,
+      "MAPE": 0.052450202367546744
+    },
+    {
+      "route": "Kolkata \u2192 Delhi",
+      "class": "Business",
+      "n": 549,
+      "MAE": 2765.9640931668814,
+      "MAPE": 0.05391662930320467
+    },
+    {
+      "route": "Delhi \u2192 Kolkata",
+      "class": "Business",
+      "n": 690,
+      "MAE": 2820.4808586430754,
+      "MAPE": 0.0551134819651795
+    },
+    {
+      "route": "Chennai \u2192 Mumbai",
+      "class": "Business",
+      "n": 587,
+      "MAE": 3273.0368971666917,
+      "MAPE": 0.056040103978534976
+    },
+    {
+      "route": "Delhi \u2192 Mumbai",
+      "class": "Business",
+      "n": 1111,
+      "MAE": 2329.8435383616675,
+      "MAPE": 0.05662824047708762
+    },
+    {
+      "route": "Chennai \u2192 Bangalore",
+      "class": "Business",
+      "n": 532,
+      "MAE": 2951.2038915395215,
+      "MAPE": 0.05834882544440607
+    },
+    {
+      "route": "Bangalore \u2192 Hyderabad",
+      "class": "Business",
+      "n": 628,
+      "MAE": 2574.968135282403,
+      "MAPE": 0.0601076305438331
+    },
+    {
+      "route": "Hyderabad \u2192 Bangalore",
+      "class": "Business",
+      "n": 584,
+      "MAE": 2975.4045173199197,
+      "MAPE": 0.0633497238775803
+    },
+    {
+      "route": "Chennai \u2192 Hyderabad",
+      "class": "Business",
+      "n": 452,
+      "MAE": 4022.37520261647,
+      "MAPE": 0.06479685256241005
+    },
+    {
+      "route": "Bangalore \u2192 Chennai",
+      "class": "Economy",
+      "n": 890,
+      "MAE": 351.15334441707046,
+      "MAPE": 0.0664921263004294
+    },
+    {
+      "route": "Mumbai \u2192 Delhi",
+      "class": "Business",
+      "n": 1055,
+      "MAE": 3061.987556632534,
+      "MAPE": 0.07276790217492357
+    },
+    {
+      "route": "Kolkata \u2192 Bangalore",
+      "class": "Economy",
+      "n": 1488,
+      "MAE": 506.1320378241892,
+      "MAPE": 0.08134986508749827
+    },
+    {
+      "route": "Chennai \u2192 Bangalore",
+      "class": "Economy",
+      "n": 890,
+      "MAE": 445.4498360391474,
+      "MAPE": 0.08544385562327406
+    },
+    {
+      "route": "Kolkata \u2192 Mumbai",
+      "class": "Economy",
+      "n": 1737,
+      "MAE": 521.2040245425294,
+      "MAPE": 0.08987462032686859
+    },
+    {
+      "route": "Bangalore \u2192 Mumbai",
+      "class": "Economy",
+      "n": 1827,
+      "MAE": 395.07315611836196,
+      "MAPE": 0.0931180125795328
+    },
+    {
+      "route": "Bangalore \u2192 Delhi",
+      "class": "Economy",
+      "n": 2106,
+      "MAE": 449.21091818896963,
+      "MAPE": 0.09931976307044427
+    },
+    {
+      "route": "Mumbai \u2192 Kolkata",
+      "class": "Economy",
+      "n": 1830,
+      "MAE": 540.1144844981814,
+      "MAPE": 0.0997014658233901
+    },
+    {
+      "route": "Delhi \u2192 Bangalore",
+      "class": "Economy",
+      "n": 2161,
+      "MAE": 479.88804999367875,
+      "MAPE": 0.09980985837145585
+    },
+    {
+      "route": "Bangalore \u2192 Kolkata",
+      "class": "Economy",
+      "n": 1441,
+      "MAE": 553.6129477328711,
+      "MAPE": 0.1032939932395235
+    },
+    {
+      "route": "Hyderabad \u2192 Delhi",
+      "class": "Economy",
+      "n": 1340,
+      "MAE": 407.1942363313215,
+      "MAPE": 0.10491992793434617
+    },
+    {
+      "route": "Kolkata \u2192 Chennai",
+      "class": "Economy",
+      "n": 880,
+      "MAE": 559.0814926331309,
+      "MAPE": 0.11241379301263675
+    },
+    {
+      "route": "Delhi \u2192 Chennai",
+      "class": "Economy",
+      "n": 1630,
+      "MAE": 444.52421251923164,
+      "MAPE": 0.11431152672998582
+    },
+    {
+      "route": "Kolkata \u2192 Delhi",
+      "class": "Economy",
+      "n": 1675,
+      "MAE": 590.7523076597627,
+      "MAPE": 0.1182009522424085
+    },
+    {
+      "route": "Hyderabad \u2192 Mumbai",
+      "class": "Economy",
+      "n": 1446,
+      "MAE": 513.4337638539823,
+      "MAPE": 0.1201633010271875
+    },
+    {
+      "route": "Mumbai \u2192 Bangalore",
+      "class": "Economy",
+      "n": 1818,
+      "MAE": 541.7038173008348,
+      "MAPE": 0.12751814964788122
+    },
+    {
+      "route": "Delhi \u2192 Mumbai",
+      "class": "Economy",
+      "n": 2088,
+      "MAE": 557.0778927437078,
+      "MAPE": 0.12770611621728237
+    },
+    {
+      "route": "Mumbai \u2192 Hyderabad",
+      "class": "Economy",
+      "n": 1429,
+      "MAE": 573.4918319177611,
+      "MAPE": 0.1290729370388832
+    },
+    {
+      "route": "Delhi \u2192 Kolkata",
+      "class": "Economy",
+      "n": 1819,
+      "MAE": 631.0997564825974,
+      "MAPE": 0.1294408498376596
+    },
+    {
+      "route": "Bangalore \u2192 Hyderabad",
+      "class": "Economy",
+      "n": 1287,
+      "MAE": 490.03694969278655,
+      "MAPE": 0.13157108025222622
+    },
+    {
+      "route": "Hyderabad \u2192 Bangalore",
+      "class": "Economy",
+      "n": 1178,
+      "MAE": 493.30229253066284,
+      "MAPE": 0.1387277248899347
+    },
+    {
+      "route": "Mumbai \u2192 Chennai",
+      "class": "Economy",
+      "n": 1379,
+      "MAE": 456.1688212259999,
+      "MAPE": 0.14076185409206857
+    },
+    {
+      "route": "Chennai \u2192 Delhi",
+      "class": "Economy",
+      "n": 1565,
+      "MAE": 547.2625921016684,
+      "MAPE": 0.14160811746413768
+    },
+    {
+      "route": "Delhi \u2192 Hyderabad",
+      "class": "Economy",
+      "n": 1456,
+      "MAE": 506.7184829066152,
+      "MAPE": 0.1465846377702292
+    },
+    {
+      "route": "Kolkata \u2192 Hyderabad",
+      "class": "Economy",
+      "n": 1148,
+      "MAE": 674.5156938134709,
+      "MAPE": 0.14691466247844057
+    },
+    {
+      "route": "Mumbai \u2192 Delhi",
+      "class": "Economy",
+      "n": 2097,
+      "MAE": 626.4393599080087,
+      "MAPE": 0.14736222655869446
+    },
+    {
+      "route": "Hyderabad \u2192 Kolkata",
+      "class": "Economy",
+      "n": 1216,
+      "MAE": 719.0694102248914,
+      "MAPE": 0.159756089363279
+    },
+    {
+      "route": "Chennai \u2192 Kolkata",
+      "class": "Economy",
+      "n": 1065,
+      "MAE": 814.476734318224,
+      "MAPE": 0.17060619587207004
+    },
+    {
+      "route": "Chennai \u2192 Mumbai",
+      "class": "Economy",
+      "n": 1257,
+      "MAE": 667.49827693051,
+      "MAPE": 0.18122962512924723
+    },
+    {
+      "route": "Hyderabad \u2192 Chennai",
+      "class": "Economy",
+      "n": 870,
+      "MAE": 605.0094108268642,
+      "MAPE": 0.20825747580125328
+    },
+    {
+      "route": "Chennai \u2192 Hyderabad",
+      "class": "Economy",
+      "n": 846,
+      "MAE": 615.3738037174885,
+      "MAPE": 0.25078888930362064
+    }
+  ],
+  "error_by_days_left": [
+    {
+      "days_left": 40,
+      "MAE": 903.2044876499167,
+      "MAPE": 0.09204004494431088
+    },
+    {
+      "days_left": 41,
+      "MAE": 1042.4650302348816,
+      "MAPE": 0.09064758677945843
+    },
+    {
+      "days_left": 42,
+      "MAE": 811.5542824607447,
+      "MAPE": 0.08593243464321111
+    },
+    {
+      "days_left": 43,
+      "MAE": 936.1689514054661,
+      "MAPE": 0.08649013411463806
+    },
+    {
+      "days_left": 44,
+      "MAE": 989.7701248605189,
+      "MAPE": 0.09592156125220505
+    },
+    {
+      "days_left": 45,
+      "MAE": 1432.4629389397003,
+      "MAPE": 0.11491976814292772
+    },
+    {
+      "days_left": 46,
+      "MAE": 1251.0974724301986,
+      "MAPE": 0.11292127760193786
+    },
+    {
+      "days_left": 47,
+      "MAE": 1251.7734371711495,
+      "MAPE": 0.11471048146686086
+    },
+    {
+      "days_left": 48,
+      "MAE": 1204.356457926905,
+      "MAPE": 0.10981046582130678
+    },
+    {
+      "days_left": 49,
+      "MAE": 1143.5032975740646,
+      "MAPE": 0.1094632070655942
+    }
+  ],
+  "error_by_window_random_holdout": [
+    {
+      "window": "1-3 days",
+      "n": 2020,
+      "MAE": 3893.0821695829823,
+      "MAPE": 0.18773719919651474
+    },
+    {
+      "window": "4-7 days",
+      "n": 4391,
+      "MAE": 2497.011086649864,
+      "MAPE": 0.10865637724827773
+    },
+    {
+      "window": "8-14 days",
+      "n": 8514,
+      "MAE": 1795.8459828277503,
+      "MAPE": 0.09408122945159872
+    },
+    {
+      "window": "15-30 days",
+      "n": 20740,
+      "MAE": 1146.1632012588989,
+      "MAPE": 0.08611518885146183
+    },
+    {
+      "window": "31-49 days",
+      "n": 24366,
+      "MAE": 957.217860525592,
+      "MAPE": 0.07681526964260064
+    }
+  ],
+  "runtime_seconds": 70.7
+}

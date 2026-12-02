@@ -1,0 +1,3 @@
+# Optional extras (not required; FareCast runs without them).
+# xgboost: if installed, scripts/train_models.py adds an XGBoost Regressor to the model comparison automatically.
+xgboost>=2.0

@@ -1,0 +1,43 @@
+[browser]
+# Privacy / offline: do not send usage statistics anywhere.
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+# FareCast's own port. Career Compass uses Streamlit's default 8501, so both apps can run side by side.
+port = 8502
+# Serve on this computer only. Also stops Streamlit from contacting an outside service
+# to look up the machine's public IP for the "External URL" line.
+address = "localhost"
+# Headless: never stop at Streamlit's first-run e-mail prompt (run_app.bat opens the browser instead).
+headless = true
+
+# --------------------------------------------------------------------------
+# "Sky" theme: sky blue + white clouds.
+#   Deep sky #0A4D8C   Sky #1E8FE1   Mid sky #5DB7F5   Light sky #BFE4FB   Pale #EAF6FF
+# --------------------------------------------------------------------------
+[theme]
+base = "light"
+primaryColor = "#1E8FE1"
+backgroundColor = "#F3FAFF"
+secondaryBackgroundColor = "#E1F1FD"
+textColor = "#0E2A47"
+linkColor = "#0A6FC2"
+borderColor = "#CFE6F8"
+dataframeHeaderBackgroundColor = "#D9EEFC"
+blueColor = "#1E8FE1"
+baseRadius = "0.7rem"
+headingFontWeights = [800, 700, 700, 600, 600, 600]
+showSidebarBorder = false
+chartCategoricalColors = ["#1E8FE1", "#0A4D8C", "#FFC845", "#5DB7F5", "#7A5CC8", "#2E9E6A", "#E5737A", "#94A9C2"]
+
+[theme.sidebar]
+backgroundColor = "#1E8FE1"
+secondaryBackgroundColor = "#1678C2"
+textColor = "#FFFFFF"
+primaryColor = "#FFFFFF"
+linkColor = "#EAF6FF"
+borderColor = "#5DB7F5"
+codeBackgroundColor = "#1678C2"

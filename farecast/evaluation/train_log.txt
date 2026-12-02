@@ -1,0 +1,51 @@
+Chronological split:
+  train        191,611 rows  2022-02-11 .. 2022-03-14  days_left [1, 32]
+  validation    45,306 rows  2022-03-15 .. 2022-03-21  days_left [33, 39]
+  test          63,236 rows  2022-03-22 .. 2022-03-31  days_left [40, 49]
+Model comparison on validation:
+  Group-median baseline    valid MAE=    3024  R2=0.9445  (0.1s)
+  Linear Regression        valid MAE=    6860  R2=0.7152  (1.5s)
+  Random Forest            valid MAE=    1167  R2=0.9894  (2.4s)
+  Hist Gradient Boosting   valid MAE=    1489  R2=0.9845  (11.1s)
+Selected: Random Forest
+  test Group-median baseline    MAE=    2927  RMSE=    5347  R2=0.9444  MAPE=0.320
+  test Linear Regression        MAE=    6512  RMSE=   11634  R2=0.7365  MAPE=0.272
+  test Random Forest            MAE=    1093  RMSE=    2479  R2=0.9880  MAPE=0.101
+  test Hist Gradient Boosting   MAE=    1475  RMSE=    2984  R2=0.9827  MAPE=0.106
+Quantile models (80% interval): fit on train, calibrate on validation, check on test...
+  raw quantile interval coverage on test:   0.766 (nominal 0.80)
+  conformal-calibrated coverage on test:    0.805 (log margin 0.003)
+Permutation importance on chronological test...
+         feature  importance      std
+           class    1.556916 0.015551
+         airline    0.094989 0.001602
+  duration_hours    0.093169 0.004150
+     source_city    0.034543 0.000338
+destination_city    0.032995 0.000856
+    arrival_slot    0.013850 0.001199
+  departure_slot    0.009646 0.000585
+           stops    0.008372 0.000502
+       days_left    0.000000 0.000000
+Random-split comparison (for contrast only)...
+  random split MAE=1353  R2=0.9841
+    window     n         MAE     MAPE
+  1-3 days  2020 3893.082170 0.187737
+  4-7 days  4391 2497.011087 0.108656
+ 8-14 days  8514 1795.845983 0.094081
+15-30 days 20740 1146.163201 0.086115
+31-49 days 24366  957.217861 0.076815
+Permutation importance on random hold-out (all booking windows present):
+         feature  importance      std
+           class    1.522151 0.006342
+         airline    0.107545 0.004528
+  duration_hours    0.095868 0.003752
+destination_city    0.038828 0.000924
+     source_city    0.036278 0.000406
+       days_left    0.027575 0.000387
+    arrival_slot    0.015670 0.000774
+           stops    0.011493 0.000766
+  departure_slot    0.011325 0.000276
+Refitting selected model + quantile models on all data for the app...
+Saved model -> C:\Users\niranjana\Desktop\nnn\project 2\farecast\models\fare_model.joblib
+Saved evaluation -> C:\Users\niranjana\Desktop\nnn\project 2\farecast\evaluation\results.json
+Done in 164.0s

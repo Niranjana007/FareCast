@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Generated artefacts (rebuild with scripts/prepare_data.py and scripts/train_models.py)
+data/processed/
+models/
+
+# Raw dataset: check the dataset licence before committing; by default keep it out of git
+data/raw/*.csv
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
